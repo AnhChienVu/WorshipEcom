@@ -1,0 +1,12 @@
+{
+  "name": "worship-ecom",
+  "version": "1.0.0",
+  "description": "It's an e-commerce website that sells worship items",
+  "license": "ISC",
+  "author": "AnhChienVu",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
